@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>外贸 Skill 导航 · 全流程 2000+</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#080d14;--bg2:#0e1620;--card:#121c27;--card2:#182532;
+  --line:#203244;--tx:#eaf2fa;--mu:#8da2b8;--mu2:#61788f;
+  --ac:#39c5d6;--acd:#2196a6;--acg:rgba(57,197,214,.12);
+}
+html,body{height:100%}
+body{background:var(--bg);color:var(--tx);
+  font:15px/1.6 "PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:var(--ac);text-decoration:none}
+a:hover{text-decoration:underline}
+
+header{padding:46px 32px 28px;border-bottom:1px solid var(--line);
+  background:radial-gradient(900px 340px at 10% -40%,rgba(57,197,214,.16),transparent 68%),
+             radial-gradient(700px 300px at 70% -30%,rgba(140,90,255,.12),transparent 70%)}
+.h-in{max-width:1560px;margin:0 auto}
+h1{font-size:42px;letter-spacing:-1.5px;font-weight:800;line-height:1.15}
+h1 em{font-style:normal;color:var(--ac)}
+.sub{color:var(--mu);margin-top:10px;font-size:15px;max-width:960px}
+.nums{display:flex;gap:44px;margin-top:26px;flex-wrap:wrap}
+.num b{display:block;font-size:30px;font-weight:800;letter-spacing:-.5px;color:var(--ac)}
+.num span{font-size:13px;color:var(--mu)}
+
+.wrap{max-width:1560px;margin:0 auto;display:flex;align-items:flex-start}
+aside{width:216px;flex:0 0 216px;position:sticky;top:0;max-height:100vh;overflow-y:auto;
+  padding:22px 12px 60px 0;border-right:1px solid var(--line)}
+aside::-webkit-scrollbar{width:8px}
+aside::-webkit-scrollbar-thumb{background:#233c52;border-radius:8px}
+.side-t{font-size:11px;letter-spacing:1.4px;color:var(--mu2);padding:0 10px 10px;font-weight:700}
+.pf{display:flex;align-items:center;gap:10px;width:100%;padding:8px 10px;border-radius:9px;
+  background:none;border:0;color:var(--mu);font-size:14px;cursor:pointer;text-align:left;font-family:inherit}
+.pf:hover{background:var(--bg2);color:var(--tx)}
+.pf.on{background:var(--acg);color:var(--ac)}
+.pf .dot{width:22px;height:22px;border-radius:7px;flex:0 0 22px;display:grid;place-items:center;
+  font-size:10px;font-weight:800;color:#071120;letter-spacing:-.3px}
+.pf .nm{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pf .ct{font-size:12px;color:var(--mu2);font-variant-numeric:tabular-nums}
+.pf.on .ct{color:var(--acd)}
+
+main{flex:1;min-width:0;padding:22px 24px 80px 26px}
+.bar{display:flex;gap:12px;align-items:center;margin-bottom:16px;flex-wrap:wrap}
+#q{flex:1;min-width:260px;padding:13px 16px;border-radius:11px;border:1px solid var(--line);
+  background:var(--bg2);color:var(--tx);font-size:15px;font-family:inherit;outline:none}
+#q:focus{border-color:var(--acd);box-shadow:0 0 0 3px var(--acg)}
+#q::placeholder{color:var(--mu2)}
+select{padding:12px 14px;border-radius:11px;border:1px solid var(--line);background:var(--bg2);
+  color:var(--tx);font-size:14px;font-family:inherit;outline:none;cursor:pointer}
+#count{color:var(--mu);font-size:13px;white-space:nowrap}
+#count b{color:var(--ac);font-variant-numeric:tabular-nums}
+
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.chip{padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:transparent;
+  color:var(--mu);font-size:13px;cursor:pointer;font-family:inherit;transition:.12s}
+.chip:hover{border-color:#3d3448;color:var(--tx)}
+.chip.on{background:var(--ac);border-color:var(--ac);color:#071120;font-weight:700}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:16px 16px 14px;
+  cursor:pointer;transition:.14s;display:flex;flex-direction:column;gap:9px;min-height:150px}
+.card:hover{background:var(--card2);border-color:#2c4c66;transform:translateY(-2px)}
+.c-t{font-size:16px;font-weight:700;line-height:1.35}
+.c-n{font-size:11px;color:var(--mu2);font-family:ui-monospace,Menlo,Consolas,monospace;margin-top:3px;word-break:break-all}
+.c-s{font-size:13px;color:var(--mu);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.c-f{display:flex;align-items:center;gap:8px;margin-top:auto;flex-wrap:wrap}
+.tag{font-size:11px;padding:3px 8px;border-radius:6px;background:var(--acg);color:var(--ac);
+  border:1px solid rgba(57,197,214,.2);white-space:nowrap}
+.tag.g{background:#162836;color:var(--mu);border-color:var(--line)}
+.st{margin-left:auto;font-size:12px;color:#e0b557;font-variant-numeric:tabular-nums;white-space:nowrap}
+.st:before{content:"★ "}
+.empty{padding:70px 0;text-align:center;color:var(--mu2)}
+#more{display:none;margin:26px auto 0;padding:13px 34px;border-radius:11px;border:1px solid var(--line);
+  background:var(--bg2);color:var(--tx);font-size:14px;cursor:pointer;font-family:inherit}
+#more:hover{border-color:var(--acd);color:var(--ac)}
+
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;z-index:99;padding:40px 20px;overflow-y:auto}
+.modal.on{display:block}
+.mcard{max-width:720px;margin:0 auto;background:var(--card);border:1px solid #2a4359;border-radius:16px;
+  padding:30px 30px 26px;position:relative;box-shadow:0 24px 70px rgba(0,0,0,.55)}
+.x{position:absolute;top:16px;right:16px;width:32px;height:32px;border-radius:8px;border:1px solid var(--line);
+  background:var(--bg2);color:var(--mu);font-size:16px;cursor:pointer;line-height:1;font-family:inherit}
+.x:hover{color:#fff;background:#233c52}
+.m-t{font-size:24px;font-weight:800;padding-right:44px;line-height:1.3}
+.m-n{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:var(--mu2);margin-top:6px;word-break:break-all}
+.m-s{color:#c4d5e4;margin:16px 0;font-size:14.5px}
+.m-d{color:var(--mu);font-size:13px;border-left:2px solid var(--line);padding-left:12px;margin:14px 0;word-break:break-word;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.kv{display:grid;grid-template-columns:76px 1fr;gap:9px 10px;font-size:13.5px;margin:18px 0;align-items:baseline}
+.kv dt{color:var(--mu2);font-size:12.5px}
+.kv dd{color:#c4d5e4;word-break:break-all}
+.prompt{background:#070e16;border:1px solid var(--line);border-radius:10px;padding:14px 15px;
+  font:13px/1.65 ui-monospace,Menlo,Consolas,monospace;color:#a8becf;white-space:pre-wrap;margin:12px 0;word-break:break-word}
+.acts{display:flex;gap:10px;margin-top:8px;flex-wrap:wrap}
+.btn{padding:11px 20px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);
+  color:var(--tx);font-size:13.5px;cursor:pointer;font-family:inherit;display:inline-block}
+.btn:hover{border-color:#3d3448}
+.btn.p{background:var(--ac);border-color:var(--ac);color:#071120;font-weight:700}
+.btn.p:hover{background:#5fd8e6}
+.lbl{font-size:11px;letter-spacing:1.2px;color:var(--mu2);font-weight:700;margin-top:20px}
+
+footer{border-top:1px solid var(--line);padding:26px 32px 40px;color:var(--mu2);font-size:12.5px;line-height:1.9}
+footer .in{max-width:1560px;margin:0 auto}
+footer b{color:var(--mu)}
+
+@media(max-width:880px){
+  header{padding:30px 18px 22px}
+  h1{font-size:30px}
+  .nums{gap:26px}
+  .wrap{display:block}
+  aside{width:auto;flex:none;position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);
+    padding:14px 14px 14px 18px;display:flex;gap:8px;overflow-x:auto;white-space:nowrap}
+  .side-t{display:none}
+  .pf{width:auto;flex:0 0 auto}
+  main{padding:18px 18px 60px}
+  .grid{grid-template-columns:1fr}
+  .mcard{padding:24px 20px 20px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="h-in">
+    <h1>外贸 <em>Skill</em> 导航</h1>
+    <div class="sub">按外贸从业者工作全流程收录的 __N__ 条 AI Skill：外贸专项（客户开发、开发信、询盘报价、物流关务、展会）、客户开发与销售（背调、冷邮件、LinkedIn、话术复盘）、跨境电商平台运营（Amazon、Shopify、TikTok Shop、独立站等出口平台）、通用提效工具。全部来自 GitHub 公开仓库并逐条验证 SKILL.md 真实存在，纯国内电商条目已剔除 __DROP__ 条。支持搜索、板块切换和细分用途筛选，每个 Skill 都附可直接复制的安装提示词，全离线可用。</div>
+    <div class="nums">
+      <div class="num"><b id="n1">0</b><span>个 Skill</span></div>
+      <div class="num"><b id="n2">0</b><span>大板块</span></div>
+      <div class="num"><b id="n3">0</b><span>类细分用途</span></div>
+      <div class="num"><b id="n4">0</b><span>个来源仓库</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <aside id="side"><div class="side-t">业务板块</div></aside>
+  <main>
+    <div class="bar">
+      <input id="q" placeholder="搜你要干的活，比如：选品 / 开发信 / 领英 / 报价单 / 预约 / Listing / 广告">
+      <select id="sort">
+        <option value="rec">推荐排序</option>
+        <option value="stars">按星标排序</option>
+        <option value="name">按名称排序</option>
+      </select>
+      <div id="count"></div>
+    </div>
+    <div class="chips" id="cats"></div>
+    <div class="grid" id="grid"></div>
+    <button id="more">加载更多</button>
+  </main>
+</div>
+
+<footer>
+  <div class="in">
+    <div><b>共 __N__ 个 Skill，来自 __R__ 个 GitHub 公开仓库</b>，采集日期 __DATE__。板块构成：外贸专项 __G1__ 条（含 162 条人工逐条精标）、客户开发与销售 __G2__ 条、跨境电商平台运营 __G3__ 条、通用提效工具 __G4__ 条。纯国内电商平台（淘宝、京东、拼多多、抖音小店等）条目已剔除 __DROP__ 条，不混入无关内容。每个 Skill 归原作者所有，许可看各自仓库的 LICENSE；标"未标注"的表示该仓库没有放许可证文件，使用前请先联系作者确认。</div>
+    <div>口径说明：纯外贸专项 Skill 在 GitHub 上数量有限，本页按外贸从业者实际工作全流程宽口径收录——客户开发、跨境出口平台运营（Amazon、Shopee、Temu、AliExpress、Ozon、独立站等均为出口业务）、通用提效（产品图、营销视频、文案写作）。目录只放名称、说明、链接和许可信息，不复制技能正文。</div>
+  </div>
+</footer>
+
+<div class="modal" id="modal"><div class="mcard" id="mcard"></div></div>
+
+<script>
+const DATA = __DATA__;
+const ORDER = __ORDER__;
+const PAGE = 36;
+const S = {plat:"全部", cat:"全部", q:"", sort:"rec", limit:PAGE, list:[]};
+const $ = id => document.getElementById(id);
+
+function hue(s){let h=0;for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))%360;return h;}
+function esc(s){return (s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+function fmt(n){return (n||0).toLocaleString("zh-CN");}
+function initial(s){return s.slice(0,2);}
+
+(function(){
+  const side=$("side");
+  const all=document.createElement("button");
+  all.className="pf on"; all.dataset.p="全部";
+  all.innerHTML='<span class="dot" style="background:#39c5d6">全</span><span class="nm">全部板块</span><span class="ct">'+DATA.length+'</span>';
+  side.appendChild(all);
+  const platCnt={};
+  DATA.forEach(x=>{platCnt[x.g]=(platCnt[x.g]||0)+1;});
+  ORDER.forEach(p=>{
+    const b=document.createElement("button");
+    b.className="pf"; b.dataset.p=p;
+    b.innerHTML='<span class="dot" style="background:hsl('+hue(p)+',70%,66%)">'+esc(initial(p))+'</span><span class="nm">'+esc(p)+'</span><span class="ct">'+platCnt[p]+'</span>';
+    side.appendChild(b);
+  });
+  side.addEventListener("click",e=>{
+    const b=e.target.closest(".pf"); if(!b) return;
+    side.querySelectorAll(".pf").forEach(x=>x.classList.remove("on"));
+    b.classList.add("on"); S.plat=b.dataset.p; S.cat="全部"; S.limit=PAGE;
+    buildCats(); render();
+  });
+})();
+
+function buildCats(){
+  const cnt={};
+  DATA.forEach(x=>{ if(S.plat==="全部"||x.g===S.plat) cnt[x.c]=(cnt[x.c]||0)+1; });
+  const cats=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]);
+  const box=$("cats"); box.innerHTML="";
+  ["全部",...cats].forEach(c=>{
+    const b=document.createElement("button");
+    b.className="chip"+(c==="全部"?" on":""); b.textContent=c; b.dataset.c=c;
+    box.appendChild(b);
+  });
+}
+buildCats();
+$("cats").addEventListener("click",e=>{
+  const b=e.target.closest(".chip"); if(!b) return;
+  document.querySelectorAll("#cats .chip").forEach(x=>x.classList.remove("on"));
+  b.classList.add("on"); S.cat=b.dataset.c; S.limit=PAGE; render();
+});
+
+let t=null;
+$("q").addEventListener("input",e=>{clearTimeout(t);t=setTimeout(()=>{S.q=e.target.value.trim().toLowerCase();S.limit=PAGE;render();},140);});
+$("sort").addEventListener("change",e=>{S.sort=e.target.value;S.limit=PAGE;render();});
+$("more").addEventListener("click",()=>{S.limit+=PAGE;draw();});
+
+function match(x){
+  if(S.plat!=="全部" && x.g!==S.plat) return false;
+  if(S.cat!=="全部" && x.c!==S.cat) return false;
+  if(!S.q) return true;
+  const hay=[x.t,x.n,x.s,x.d,x.c,x.g,(x.tg||[]).join(" "),x.r].join(" ").toLowerCase();
+  return S.q.split(/\s+/).every(w=>hay.includes(w));
+}
+function interleave(arr){
+  const g=new Map();
+  for(const x of arr){const k=x.r||"?";if(!g.has(k))g.set(k,[]);g.get(k).push(x);}
+  const qs=[...g.values()],out=[];let more=true;
+  while(more){more=false;for(const q of qs){if(q.length){out.push(q.shift());more=true;}}}
+  return out;
+}
+function render(){
+  let list=DATA.filter(match);
+  if(S.sort==="name") list=list.slice().sort((a,b)=>(a.t||"").localeCompare(b.t||"","zh"));
+  else if(S.sort==="stars") list=list.slice().sort((a,b)=>(b.st||0)-(a.st||0));
+  else list=interleave(list.slice().sort((a,b)=>(b.st||0)-(a.st||0)));
+  S.list=list; draw();
+}
+function draw(){
+  const g=$("grid"), show=S.list.slice(0,S.limit);
+  $("count").innerHTML="共 <b>"+fmt(S.list.length)+"</b> 个";
+  if(!S.list.length){
+    g.innerHTML='<div class="empty" style="grid-column:1/-1">没找到，换个说法试试（比如 选品 / 开发信 / 领英 / 预约 / 广告）</div>';
+    $("more").style.display="none"; return;
+  }
+  g.innerHTML=show.map((x,i)=>`
+    <div class="card" data-i="${i}">
+      <div>
+        <div class="c-t">${esc(x.t)}</div>
+        <div class="c-n">${esc(x.n)}</div>
+      </div>
+      <div class="c-s">${esc(x.s)}</div>
+      <div class="c-f">
+        <span class="tag">${esc(x.g)}</span>
+        ${(x.tg||[]).map(p=>'<span class="tag g">'+esc(p)+'</span>').join("")}
+        <span class="st">${fmt(x.st)}</span>
+      </div>
+    </div>`).join("");
+  $("more").style.display=S.list.length>S.limit?"block":"none";
+  $("more").textContent="加载更多（还有 "+fmt(S.list.length-S.limit)+" 个）";
+}
+
+$("grid").addEventListener("click",e=>{
+  const c=e.target.closest(".card"); if(!c) return;
+  open(S.list[+c.dataset.i]);
+});
+
+function promptOf(x){
+  const dir = x.dir ? x.dir : "仓库根目录";
+  return "帮我安装「"+x.t+"」这个 Skill。\n仓库："+x.ru+"\n目录："+dir+"\n装好后读一遍 SKILL.md，告诉我装好了。";
+}
+function open(x){
+  $("mcard").innerHTML=`
+    <button class="x" id="cx">×</button>
+    <div class="m-t">${esc(x.t)}</div>
+    <div class="m-n">${esc(x.n)}</div>
+    <div class="m-s">${esc(x.s)}</div>
+    ${x.d && x.d!==x.s ? '<div class="m-d">原文：'+esc(x.d)+'</div>' : ""}
+    <dl class="kv">
+      <dt>所属板块</dt><dd><span class="tag">${esc(x.g)}</span></dd>
+      <dt>细分用途</dt><dd>${esc(x.c)}</dd>
+      <dt>星标</dt><dd>${fmt(x.st)}</dd>
+      <dt>许可</dt><dd>${esc(x.l)}</dd>
+      <dt>仓库</dt><dd><a href="${esc(x.ru)}" target="_blank" rel="noopener">${esc(x.r)}</a></dd>
+      <dt>原文</dt><dd><a href="${esc(x.u)}" target="_blank" rel="noopener">SKILL.md</a></dd>
+    </dl>
+    <div class="lbl">安装提示词</div>
+    <div class="prompt">${esc(promptOf(x))}</div>
+    <div class="acts">
+      <button class="btn p" id="cp">复制提示词</button>
+      <a class="btn" href="${esc(x.ru)}" target="_blank" rel="noopener">打开仓库</a>
+    </div>`;
+  $("modal").classList.add("on"); document.body.style.overflow="hidden";
+  $("cx").onclick=close;
+  $("cp").onclick=()=>{
+    const txt=promptOf(x);
+    const done=()=>{$("cp").textContent="已复制";setTimeout(()=>{$("cp").textContent="复制提示词";},1500);};
+    if(navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(done).catch(()=>fb(txt,done));
+    else fb(txt,done);
+    function fb(t,cb){const ta=document.createElement("textarea");ta.value=t;ta.style.position="fixed";ta.style.opacity="0";
+      document.body.appendChild(ta);ta.select();try{document.execCommand("copy");cb();}catch(e){alert("复制失败，请手动选中复制");}document.body.removeChild(ta);}
+  };
+}
+function close(){$("modal").classList.remove("on");document.body.style.overflow="";}
+$("modal").addEventListener("click",e=>{if(e.target.id==="modal")close();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")close();});
+
+$("n1").textContent=fmt(DATA.length);
+$("n2").textContent=ORDER.length;
+$("n3").textContent=fmt(new Set(DATA.map(x=>x.c)).size);
+$("n4").textContent=fmt(new Set(DATA.map(x=>x.r)).size);
+render();
+</script>
+</body>
+</html>
